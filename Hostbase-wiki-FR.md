@@ -98,7 +98,7 @@ Tout simplement car la personne n'est pas tomber dans le piège et n'a pas appuy
 # **Comment modifier les pages de phishing de hostbase ?**
 
 
-**Avant de faire ça vous devez posséder les connaissances nécessaires en html, css et un peu de php**
+**Avant de faire ça vous devez posséder les connaissances nécessaires en html, css, un peu de php et aussi de gestion de serveur apache pour attribuer les droits nécessaires aux fichiers que hostbase automatise fait de son coté pendant l'attaque**
 
 
 Les pages de phishing sont plutot pas mal et adaptées selon l'opérateur mais si vous souhaitez les modifier il vous suffit juste de créer un dossier **msftconnecttest** a la racine de votre serveur apache.Ensuite vous allez dans le répertoire /etc ou sont localisées les pages de phishing puis vous cherchez par exemple "sfrwpa3", vous rentrez dans le dossier et vous copiez tout les fichiers dans apache donc dans /var/www/msftconnecttest.Une fois que c'est fait, redémarrez votre serveur apache avec
