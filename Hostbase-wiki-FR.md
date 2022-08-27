@@ -105,7 +105,7 @@ Les pages de phishing sont plutot pas mal et adaptées selon l'opérateur mais s
 
 `service apache2 restart`
 
-Allez dans votre navigateur et afficher la page de phishing (donc sfrwpa3 dans notre exemple): [http://127.0.0.1/msftconnecttest/sfrwpa3.php](http://127.0.0.1/msftconnecttest/sfrwpa3.php)
+Allez dans votre navigateur et affichez la page de phishing (donc sfrwpa3 dans notre exemple): [http://127.0.0.1/msftconnecttest/sfrwpa3.php](http://127.0.0.1/msftconnecttest/sfrwpa3.php)
 
 
 Une fois que vous aurez modifier la page de phishing pour pouvoir l'utiliser avec hostbase, revenez dans /etc et copiez l'intégralité de vos fichiers modifiés dans le dossier de la page de phishing correspondant (dans notre exemple. sfrwpa3).
