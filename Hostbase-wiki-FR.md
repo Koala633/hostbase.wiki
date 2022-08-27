@@ -95,7 +95,7 @@ Tout simplement car la personne n'est pas tomber dans le piège et n'a pas appuy
 **Que l'attaque est marché ou pas on sort toujours du programme en entrant ctrl+c dans la console de hostbase pour laisser tout bien propre après l'utilisation du programme nous permettant au passage de redémarrer network-manager**
 
 
-## ** Comment modifier les pages de phishing de hostbase ?**
+# **Comment modifier les pages de phishing de hostbase ?**
 
 
 **Avant de faire ça vous devez posséder les connaissances nécessaires en html, css et un peu de php**
