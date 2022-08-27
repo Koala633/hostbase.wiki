@@ -1,0 +1,124 @@
+# Bienvenue sur le wiki de hostbase (toutes versions confondues).Vous trouverez ici comment résoudre les erreurs les plus connues pendant l'utilisation du programme ainsi que les questions souvent posées.
+
+
+Avant de me contacter ou d'ouvrir une issue sur github, bien lire le fichier ALIREIMPORTANT dans le dossier de hostbase-1.5FR et lire aussi l'intégralité de cette page.Par ailleurs ne jamais renommer le dossier hostbase-1.5FR avec un autre nom car pour que le programme fonctionne et pour des raisons techniques on a besoin que le dossier garde le meme nom d'origine.
+
+
+## **1- Je lance l'attaque et je ne vois pas mon faux point d'accès appaitre dans les réseaux sans fil depuis le téléphone ou un autre ordinateur.**
+
+Cause possible:
+
+Il se peut que votre carte wifi ne soit pas compatible pour créer un faux point d'accès.Pour vérifier ça c'est très simple, lancez cette commande.
+
+`iw list | grep "Supported interface modes" -A 8`
+
+Si votre interface est compatible pour créer un faux point d'accès (fake AP) le retour de commande devrait etre comme ceci
+
+`Supported interface modes:`
+
+		 IBSS
+		 managed
+		 AP
+		 AP/VLAN
+		 WDS
+		 monitor
+		 mesh point
+
+
+## **2- Je lance l'attaque et j'ai vérifié que ma carte est bien compatible pour la création du faux point d'accès mais mon fake AP n'apparait toujours pas.**
+
+Premièrement vérifier les logs dans la console ou vous avez lancer hostbase.
+
+Cause possible:
+
+Une mauvaise sélection de la carte wifi compatible avec la création du fake AP et servant a faire le fake AP en est souvent la cause.Vérifiez que votre interface wifi (wlan0, wlan1 ou wlan2) soit bien la bonne carte pour faire le fake AP.
+
+Cause n°2 possible:
+
+Il se peut que quelque chose gène la création de votre fake AP.Dans la plupart des cas il s'agit de **network-manager** qui est encore en marche.Ça signifie bien souvent que vous n'etes pas passer par le l'option "scan de réseau" avant de lancer l'attaque.Donc sortez du programme en appuyant sur ctrl+c dans la console principale et relancer hostbase en passant cette fois par le scan de réseau avant de lancer l'attaque.Je rappel que si vous ne voulez pas passer par le scan de réseau vous pouvez éteindre **network-manager** avec les deux commandes suivantes.
+
+`systemctl stop NetworkManager.service`
+
+`systemctl disable NetworkManager.service`
+
+**Néanmoins je vous conseille de toujours repasser par le scan de réseau car l'AP cible peut changer souvent de canal et on a besoin de connaitre le dernier canal utilisé par l'AP cible avant de lancer une attaque.**
+
+Cause n°3 possible:
+
+Si vous avez brancher l'ensemble de vos cartes wifi avant de démarrer votre ordinateur, il se peut que votre carte wifi servant a créer le fake AP soit renommé par kali-linux autrement que wlan0.Dans ce cas ça entraine une erreur si vous avez rentrer wlan0 alors que votre carte servant a faire le fake AP a été renommée en wlan1.Pour faire simple redémarrez l'ordinateur et branchez vos cartes wifi usb qu'une fois que votre ordinateur est allumé.Ça évite ainsi les confusions.
+
+
+## **3- J'ai lancé l'attaque mais la deauth servant a faire planter l'AP cible ne semble pas marcher.**
+
+Cause possible:
+
+Vous avez fait une erreur en sélectionnant le canal ou le bssid de l'AP ciblé.
+
+
+Cause n°2 possible:
+
+Régler "iw reg" sur la nationalité du pays donc dans notre cas la France.
+
+`iw reg set FR`
+
+A noter que si vous changez de pays vous serez obliger d'adapter la commande ci-dessus en fonction du pays dans lequel vous etes.Vu que hostbase existe aussi en version espagnole, si vous allez en espagne ça sera donc la commande suivante a rentrer.
+
+`iw reg set ES`
+
+Cause n°3 possible:
+
+Votre interface n'est pas compatible en mode monitor (si c'est le cas vous aurez une erreur qui s'affiche dans les fenetres mdk3 ou mdk4).Dans ce cas la je vous invite fortement a changer d'interface wifi et d'en prendre une ou deux compatible avec le mode monitor.Les deux meilleurs cartes wifi pour faire des tests d'intrusion wifi étant la alfa036H et la alfa036ACH.A acheter sur **le site du revendeur officiel** d'alfa en France: [http://www.wifi-highpower.com/](http://www.wifi-highpower.com/) et non pas sur amazon.
+
+
+Cause n°4 possible:
+
+l'AP que vous souhaitez attaquer et immunisé contre les attaques de type deauth.C'est rare mais ça arrive.
+
+Pour toute autre problème veuillez me contacter sur discord avec des captures d'écrans de la console ou les erreurs sont apparues.Mon discord: Koala63#3474
+
+**Quelque soit les erreurs qu'on a on quitte toujours le programme en appuyant sur ctrl+c dans la console ou a été lancé hostbase.**
+
+
+# **Questions fréquentes.**
+
+## **J'ai lancer une attaque mais il ne se passe rien et la console affiche toujours "En attente d'une connexion... ctrl+c pour sortir...", pourquoi ?**
+
+Hostbase est basé sur le principe des faux points d'accès (fake AP).On fait planter l'AP ciblé pour tenter d'inciter la victime a se connecter a notre fake AP via ses réseaux sans fil.En aucun cas la victime va se connecter automatiquement a votre fake AP, ça demande une action volontaire de la victime.Donc si la victime s'en fou et attends que ça passe ou si elle a un doute, elle ne se connectera pas a votre fake AP.A noter que plus le signal du réseau ciblé est bon plus vous aurez de chance que la victime se connecte sur votre fake AP.Il s'agit donc d'une technique se social engineering(SE) et par conséquent il y a toujours un facteur aléatoire la dedans.Par ailleurs je conseille fortement d'attaquer un réseau **seulement** si il y a un périphérique ou plusieurs de connecté dessus (ceci est visible avec airodump-ng).Ça augmente les chances de réussir l'attaque car la ou les victimes sont bien connectée au réseau ciblé.
+
+
+## **J'ai lancer une attaque, quelqu'un s'est connecté mais la clé WPA ne s'est pas affichée, pourquoi ?**
+
+
+Tout simplement car la personne n'est pas tomber dans le piège et n'a pas appuyée sur son bouton WPS ou n'a pas rentrée sa clé dans le cas d'une utilisation des pages wpa3.Pour etre sur que vous n'avez pas louper la clé WPA, faites bien remonter les logs de la console de hostbase vers le haut.
+
+
+**Que l'attaque est marché ou pas on sort toujours du programme en entrant ctrl+c dans la console de hostbase pour laisser tout bien propre après l'utilisation du programme nous permettant au passage de redémarrer network-manager**
+
+
+## ** Comment modifier les pages de phishing de hostbase ?**
+
+
+**Avant de faire ça vous devez posséder les connaissances nécessaires en html, css et un peu de php**
+
+
+Les pages de phishing sont plutot pas mal et adaptées selon l'opérateur mais si vous souhaitez les modifier il vous suffit juste de créer un dossier **msftconnecttest** a la racine de votre serveur apache.Ensuite vous allez dans le répertoire /etc ou sont localisées les pages de phishing puis vous cherchez par exemple "sfrwpa3", vous rentrez dans le dossier et vous copiez tout les fichiers dans apache donc dans /var/www/msftconnecttest.Une fois que c'est fait, redémarrez votre serveur apache avec
+
+`service apache2 restart`
+
+Allez dans votre navigateur et afficher la page de phishing (donc sfrwpa3 dans notre exemple): [http://127.0.0.1/msftconnecttest/sfrwps.php](http://127.0.0.1/msftconnecttest/sfrwpa3.php)
+
+
+Une fois que vous aurez modifier la page de phishing pour pouvoir l'utiliser avec hostbase, revenez dans /etc et copiez l'intégralité de vos fichiers modifiés dans le dossier de la page de phishing correspondant (dans notre exemple. sfrwpa3).
+
+
+Si vous aimez ce projet, merci de le partager et d'en parler autour de vous et d'y mettre une petite étoile :)
+
+
+
+
+
+
+
+
+
+
