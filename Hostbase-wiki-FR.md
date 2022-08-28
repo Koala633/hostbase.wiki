@@ -67,7 +67,7 @@ A noter que si vous changez de pays vous serez obliger d'adapter la commande ci-
 
 Cause n°3 possible:
 
-Votre interface n'est pas compatible en mode monitor (si c'est le cas vous aurez une erreur qui s'affiche dans les fenetres mdk3 ou mdk4).Dans ce cas la je vous invite fortement a changer d'interface wifi et d'en prendre une ou deux compatible avec le mode monitor.Les deux meilleurs cartes wifi pour faire des tests d'intrusion wifi étant la alfa036H et la alfa036ACH.A acheter sur **le site du revendeur officiel** d'alfa en France: [http://www.wifi-highpower.com/](http://www.wifi-highpower.com/) et non pas sur amazon.
+Votre interface n'est pas compatible en mode monitor (si c'est le cas vous aurez une erreur qui s'affiche dans les fenetres mdk3 ou mdk4).Dans ce cas la je vous invite fortement a changer d'interface wifi et d'en prendre une ou deux compatible avec le mode monitor.Les deux meilleurs cartes wifi pour faire des tests d'intrusion wifi étant la alfa036H et la alfa036ACH.A acheter sur **le site du revendeur officiel** d'alfa en France: [http://www.wifi-highpower.com/](http://www.wifi-highpower.com/) et non pas sur amazon.Attention: les deux cartes présentés sont compatible monitor et très bonnes pour faire des tests mais elles ne sont pas compatibles pour la création de point d'accès (fakeAP).
 
 
 Cause n°4 possible:
