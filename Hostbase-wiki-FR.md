@@ -86,6 +86,20 @@ Si vous utilisez la version console de hostbase, il s'agit de la **ligne 25** du
 
 Si vous utilisez la version graphique de hostbase,il s'agit de la **ligne 16** dans les script **berate.rb** et **berateghz.rb**
 
+
+## **3 bis- Je lance l'attaque et j'obtiens l'erreur suivante dans la console principale ou a été lancé hostbase.**
+
+`[!] Found packet with bad FCS, skipping...`
+
+Cause:
+
+Cette erreur est très connue, elle vient de wash, effectivement on lance wash pour détecter l'appui du bouton WPS sur le réseau ciblé.Dans mon cas ça se produit selon la carte wifi que j'utilise.En théorie et je dis bien en théorie, ça ne gène pas le fonctionnement de l'attaque (ça dépend vraiment des cartes wifi que vous utilisez en faite).Si vous avec un doute et que vous voulez vous débarrasser de cette erreur, ouvrez le fichier **wash.sh** et modifiez la **ligne 35** en y rajoutant l'option **-C** en fin de commande.Néanmoins si cette erreur persiste, je vous conseille de tester wash en dehors de hostbase en passant votre carte wifi en mode moniteur et en rajoutant l'option **-C** pour voir si les réseaux s'affichent correctement ou pas, exemple de la commande la plus basique a rentrer:
+
+`wash -i wlan1 -C`
+
+Evidemment wlan1 est a changer par votre carte wifi qui cause l'erreur.Si vous voyez les réseaux s'afficher c'est que c'est bon (il faut attendre un peu), autrement si après un certain temps rien ne s'affiche c'est que votre carte n'est pas supporté par wash.
+
+
 ## **4- J'ai lancé l'attaque mais la deauth servant a faire planter l'AP cible ne semble pas marcher.**
 
 Cause possible:
