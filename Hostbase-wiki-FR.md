@@ -47,12 +47,27 @@ Cause n°3 possible:
 
 Si vous avez brancher l'ensemble de vos cartes wifi avant de démarrer votre ordinateur, il se peut que votre carte wifi servant a créer le fake AP soit renommé par kali-linux autrement que wlan0.Dans ce cas ça entraine une erreur si vous avez rentrer wlan0 alors que votre carte servant a faire le fake AP a été renommée en wlan1.Pour faire simple redémarrez l'ordinateur et branchez vos cartes wifi usb qu'une fois que votre ordinateur est allumé.Ça évite ainsi les confusions.
 
+## **3- Je lance l'attaque et j'ai vérifié que ma carte est bien compatible pour la création du faux point d'accès mais j'obtiens les erreurs suivantes.**
 
-## **3- J'ai lancé l'attaque mais la deauth servant a faire planter l'AP cible ne semble pas marcher.**
+![b1](https://user-images.githubusercontent.com/26505001/188310239-7fbd9933-9e18-4376-b87d-003e51cbc6d0.png)
 
 Cause possible:
 
-Vous avez fait une erreur en sélectionnant le canal ou le bssid de l'AP ciblé.
+Avec la dernière version de kali (2022.3 a l'heure ou j'écris ce manuel), il semble qu'il y est un problème avec berate-ap.Ça vient des HT capabilities (high throughput).J'ai pu trouver une solution a ce problème sans vraiment savoir d'ou vient ce bug.Pour résoudre ce bug il y a deux solutions:
+
+-1 Lancer le fake AP sur un canal **inférieur a 7**
+
+-2 Rajouter l'option `--ht_capab HT40` directement dans le script pour pouvoir lancer votre fake AP également sur des canaux supérieur a 7.
+
+Si vous utilisez la version console de hostbase, il s'agit de la **ligne 25** du script **berate.rb**
+
+Si vous utilisez la version graphique de hostbase,il s'agit de la **ligne 16** dans les script **berate.rb** et **berateghz.rb**
+
+## **4- J'ai lancé l'attaque mais la deauth servant a faire planter l'AP cible ne semble pas marcher.**
+
+Cause possible:
+
+Vous avez fait une erreur en sélectionnant le canal ou le bssid de l'AP ciblé ou le driver servant a faire fonctionner votre carte wifi n'est pas installé sur votre kali, (il faut se renseigner sur la compatibilité des drivers de votre carte wifi avant de vouloir lancer un programme de pentest wifi).
 
 
 Cause n°2 possible:
