@@ -47,6 +47,29 @@ Cause n°3 possible:
 
 Si vous avez brancher l'ensemble de vos cartes wifi avant de démarrer votre ordinateur, il se peut que votre carte wifi servant a créer le fake AP soit renommé par kali-linux autrement que wlan0.Dans ce cas ça entraine une erreur si vous avez rentrer wlan0 alors que votre carte servant a faire le fake AP a été renommée en wlan1.Pour faire simple redémarrez l'ordinateur et branchez vos cartes wifi usb qu'une fois que votre ordinateur est allumé.Ça évite ainsi les confusions.
 
+Deux petites astuces pour reconnaitre vos cartes wifi avant de lancer hostbase et éviter de se tromper.
+
+1- Lancez juste `airmon-ng` avant de lancer le programme, vous verrez ainsi apparaitre vos interfaces avec leurs noms et leurs drivers/chipset.
+
+2- Vous pouvez aussi modifier le fichier **NetworkManager.conf** de manière a désactiver les mac-adress random que kali utilise par défaut et ainsi reconnaitre vos carte wifi juste avec leurs adresse mac (avec un peu d'habitude).Voici comment désactiver le mac-adress random dans votre fichier **/etc/NetworkManager/NetworkManager.conf**
+
+`[main]`
+
+`plugins=ifupdown,keyfile`
+
+`[ifupdown]`
+
+`managed=false`
+
+`[device]`
+
+`wifi.scan-rand-mac-address=no`
+
+`[keyfile]`
+
+N'oubliez pas de sauvegarder.Un redémarrage de l'ordinateur sera nécessaire pour appliquer les changements.
+
+
 ## **3- Je lance l'attaque et j'ai vérifié que ma carte est bien compatible pour la création du faux point d'accès mais j'obtiens les erreurs suivantes.**
 
 ![b1](https://user-images.githubusercontent.com/26505001/188310239-7fbd9933-9e18-4376-b87d-003e51cbc6d0.png)
