@@ -131,6 +131,23 @@ Pour toute autre problème veuillez me contacter sur discord avec des captures d
 **Quelque soit les erreurs qu'on a on quitte toujours le programme en appuyant sur ctrl+c dans la console ou a été lancé hostbase.**
 
 
+## **4 bis- J'ai lancé l'attaque mais j'ai l'erreur suivante dans les fenetres mdk3/mdk4 et airodump-ng**
+
+`read failed: Network is down`
+
+`read(): Network is down Error `
+
+`can't reopen wlan`
+
+Cause possible:
+
+La carte wifi externe que vous utilisez n'est pas branché sur le bon port usb, cette erreur peut arriver quand on branche une vielle carte comme par l'exemple l'alfal036H sur un port usb3.0, dans ce cas la sortez de hostbase avec ctrl+c et rebrancher votre carte dans un port usb2 classique.
+
+Cause n°2 possible:
+
+Si l'erreur persiste le cable usb reliant la carte wifi a l'ordinateur est peut-etre défaillant, dans ce cas il faut changer le cable (ça vaut pas cher sur le net).
+
+
 # **Questions fréquentes.**
 
 ## **J'ai lancer une attaque mais il ne se passe rien et la console affiche toujours "En attente d'une connexion... ctrl+c pour sortir...", pourquoi ?**
