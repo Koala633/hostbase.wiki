@@ -1,7 +1,7 @@
 # Bienvenue sur le wiki de hostbase (toutes versions confondues).Vous trouverez ici comment résoudre les erreurs les plus connues pendant l'utilisation du programme ainsi que les questions souvent posées.
 
 
-Avant de me contacter ou d'ouvrir une issue sur github, bien lire le fichier ALIREIMPORTANT dans le dossier de hostbase-1.5FR et lire aussi l'intégralité de cette page.Par ailleurs ne jamais renommer le dossier hostbase-1.5FR avec un autre nom car pour que le programme fonctionne et pour des raisons techniques on a besoin que le dossier garde le meme nom d'origine.Pour bien commencer, entrez dans le dossier hostbase-hostbase ou hostbase-shell selon la version choisie puis copiez/collez le dossier hostbase-1.5FR qui s'y trouve quelque part sur votre disque.
+Avant de me contacter ou d'ouvrir une issue sur github, bien lire le fichier ALIREIMPORTANT dans le dossier de hostbase-1.6FR et lire aussi l'intégralité de cette page.Par ailleurs ne jamais renommer le dossier hostbase-1.6FR avec un autre nom car pour que le programme fonctionne et pour des raisons techniques on a besoin que le dossier garde le meme nom d'origine.Pour bien commencer, entrez dans le dossier hostbase-hostbase ou hostbase-shell selon la version choisie puis copiez/collez le dossier hostbase-1.6FR qui s'y trouve quelque part sur votre disque.
 
 
 ## **1- Je lance l'attaque et je ne vois pas mon faux point d'accès appaitre dans les réseaux sans fil depuis le téléphone ou un autre ordinateur.**
