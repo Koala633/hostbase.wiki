@@ -148,6 +148,16 @@ Cause n°2 possible:
 Si l'erreur persiste le cable usb reliant la carte wifi a l'ordinateur est peut-etre défaillant, dans ce cas il faut changer le cable (ça vaut pas cher sur le net).
 
 
+## **5- Avec la version hostbase-1.6FR j'ai lancé l'attaque mais je ne détecte pas le réseau ciblé sur la fréquence 5GHz**
+
+Cause possible:
+
+La carte wifi sélectionnée pour le scan en 5GHz n'est pas la bonne ou n'est pas compatible en 5GHz.
+
+Cause n°2 possible:
+
+La fréquence 5GHz est plus puissante que celle en 2.4GHz mais elle a moins de portée.Le réseau que vous attaquez est peut-etre trop loin car meme si vous le captez en 2.4GHz si il est trop loin vous ne pourrez pas capter sa fréquence 5GHz.
+
 # **Questions fréquentes.**
 
 ## **J'ai lancer une attaque mais il ne se passe rien et la console affiche toujours "En attente d'une connexion... ctrl+c pour sortir...", pourquoi ?**
