@@ -140,6 +140,8 @@ La variable $USER est à remplacer par votre nom d'utilisateur, dans mon ca c'es
 Cela activera votre venv.Pour ne pas à le faire à chaque fois : 
 
 `sed -i -e $'$a\\\nsource /home/$USER/Documents/hostbase/bin/activate' ~/.bashrc`
+
+
 `exec "$SHELL"`
 
 Puis fermez et relancez votre terminal.
