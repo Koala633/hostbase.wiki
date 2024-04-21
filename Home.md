@@ -62,7 +62,7 @@ Le script lance airodump sur une durée de 2 minutes, il sélectionne les 3 rés
 Vous l'aurez compris le script est entièrement autonome une fois que vous avez choisi 1,2 ou 3.
 
 
-** 1 Domestic mode :** il n'attaquera pas le réseau sur lequel vous etes connecté, pratique quand on a pas envie de s'auto bourriner
+**1 Domestic mode :** il n'attaquera pas le réseau sur lequel vous etes connecté, pratique quand on a pas envie de s'auto bourriner
 
 **2 Savage mode :** lui il s'en fou, il attaquera un des 3 réseaux sélectionné y compris le votre si le trafic est supérieur aux autres réseaux
 
