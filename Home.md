@@ -21,7 +21,7 @@ On demande tout simplement à l'user d'appuyer sur son bouton.Ça lui évite de 
 Hostbase existe depuis 2016 avec une version 1.0 qui était à l'époque, écrite en bash. Déjà à l'époque, c'est le premier script à avoir proposé ce type de technique.Le nom Hostbase est un mélange de **hostapd** et **airbase-ng**.Effectivement, pour ceux qui on connu cette époque, on avait airbase-ng qui a été le précurseur des faux point d'accès (rogue AP, fake AP...) puis, hostapd qui est venu compléter le lot. Par conséquent le nomemr Hostbase me semblait judicieux -:)
 
 
-## **2- Les fake AP, rogue AP etc... c'est du social engineering.**
+**# 2- Les fake AP, rogue AP etc... c'est du social engineering.**
 
 
 Dans le meme contexte j'ai fais une shoutbox basique permettant à l'user de  communiquer avec vous (depuis la version 1.6) si il clique sur le lien "Aide en ligne" qui figure au bas de la page de phishing. Pour que ça marche, une fois que le script affiche "waiting for user... ctrl+c to leave" ouvrez votre navigateur sur [http://127.0.0.1] et cliquer sur le lien aide en ligne en bas de page.
@@ -33,7 +33,7 @@ De la envoyez le premier message du genre : Je fais parti de l'assistance techin
 Si l'user se connecte à votre faux réseau il pourra vous répondre.C'est fun et ça rajoute de la crédibilité je trouve.
 
 
-##** 3- Avec cette version 1.7, je viens d'intégrer un tout nouveau système de phishing basé sur les QR code. Ça sera la norme avec le wpa3 d'ici quelques années.**
+**# 3- Avec cette version 1.7, je viens d'intégrer un tout nouveau système de phishing basé sur les QR code. Ça sera la norme avec le wpa3 d'ici quelques années.**
 
 C'est pratique surtout avec la floppée d'android qui est sur le marché et surtout ça évite de devoir taper la clé wifi. J'ai repris la meme philosophie que pour le bouton WPS, c'est à dire éviter à l'user de devoir rentrer sa clé wifi.
 
@@ -41,13 +41,13 @@ C'est pratique surtout avec la floppée d'android qui est sur le marché et surt
 Hostbase est donc le tout premier à proposer ça aussi avec cette nouvelle version.
 
 
-##** 4- Si jamais vous avez le matos qu'il faut, Hostbase prend aussi en charge l'utilisation de 3 cartes wifi en meme temps.**
+**# 4- Si jamais vous avez le matos qu'il faut, Hostbase prend aussi en charge l'utilisation de 3 cartes wifi en meme temps.**
 
 
 Autrement il vous en faudra 2 pour pouvoir utiliser ce script.
 
 
-## ** 5- Une fois avoir passé la phase de l'installation (install.sh), le script vous fait ABSOULMENT TOUT.Cette nouvelle version est en Python (python >= 3.10 required).**
+**# 5- Une fois avoir passé la phase de l'installation (install.sh), le script vous fait ABSOULMENT TOUT.Cette nouvelle version est en Python (python >= 3.10 required).**
 
 
 Voici son fonctionnement :
