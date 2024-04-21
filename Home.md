@@ -56,22 +56,22 @@ Voici son fonctionnement :
 Le script lance airodump sur une durée de 2 minutes, il sélectionne les 3 réseaux les plus proches et regarde parmi ces 3 celui qui a le plus de trafic.De là il attaque celui avec le plus de trafic et donc celui ou il y a du monde de connecté dessus.Si vous avez une carte wifi compatile 5GHz (ce que je recommande de nos jours).Il balance un scan sur la fréquence 5GHz.Si le trafic est inférieur à celui de la fréquence 2.4GHz, il lance l'attaque sur le réseau en 2.4GHz précédement sélectionné autrement si il détecte un trafic supérieur sur la fréquence 5GHz, il rebalance un scan sur la fréquence 2.4GHz pour prendre des infos sur ce nouveau réseau sur ses 2 fréquences.Dans ce cas précis la priorité est accordée à la fréquence 5GHz vu qu'elle couvre moins de distance et que la distance est un facteur clé dans la réussite d'un rogue AP (fake AP).
 
 
-## ** Si au bout de 2 minutes le script juge qu'il y a vraiment beaucoup de trafic sur un des 3 réseau sélectionné, il lancera l'attaque directement sur celui-ci sans faire plus de vérif.**
+**Si au bout de 2 minutes le script juge qu'il y a vraiment beaucoup de trafic sur un des 3 réseau sélectionné, il lancera l'attaque directement sur celui-ci sans faire plus de vérif.**
 
 
 Vous l'aurez compris le script est entièrement autonome une fois que vous avez choisi 1,2 ou 3.
 
 
-## ** 1 Domestic mode :** il n'attaquera pas le réseau sur lequel vous etes connecté, pratique quand on a pas envie de s'auto bourriner
+** 1 Domestic mode :** il n'attaquera pas le réseau sur lequel vous etes connecté, pratique quand on a pas envie de s'auto bourriner
 
-## ** 2 Savage mode :** lui il s'en fou, il attaquera un des 3 réseaux sélectionné y compris le votre si le trafic est supérieur aux autres réseaux
+**2 Savage mode :** lui il s'en fou, il attaquera un des 3 réseaux sélectionné y compris le votre si le trafic est supérieur aux autres réseaux
 
-## **3 Attack network by name :** ça parle tout seul... vous rentrez le nom d'un réseau est le script fait le reste.
+**3 Attack network by name :** ça parle tout seul... vous rentrez le nom d'un réseau est le script fait le reste.
 
 ## ** NOTE : si vous scrollez vers le haut de la console vous aurez des infos sur votre config wifi.**
 
 
-# Une chose très importante à savoir : le fichier "page" situé avec les autres script détermine la technique que vous souhaitez utiliser pour tenter de rentrer sur le réseau wifi.
+**## Une chose très importante à savoir : le fichier "page" situé avec les autres script détermine la technique que vous souhaitez utiliser pour tenter de rentrer sur le réseau wifi.**
 
 1 = technique WPS (par défaut pour l'instant).
 
