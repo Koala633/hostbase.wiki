@@ -131,7 +131,18 @@ De toute manière je règlerai les soucis au fur et à mesure.
 
 `No module named pandas`
 
-Cela signifie que vous n'avez pas lancer hostbase dans le bon dossier ou que vous n'avez pas fait l'installation correctement.Le dossier ou doit etre lancé hostbase est le suivant `/Documents/hostbase/` les autres dossiers sont des sauvegardes du script.Le dossier indiqué est l'endroit ou est installé le virtual environment de python nécéssaire à l'usage du script.
+Cela signifie que vous n'avez pas lancer hostbase dans le bon dossier ou que vous n'avez pas fait l'installation correctement.Le dossier ou doit etre lancé hostbase est le suivant `/Documents/hostbase/` les autres dossiers sont des sauvegardes du script.Le dossier indiqué est l'endroit ou est installé le virtual environment de python nécéssaire à l'usage du script. Aussi veillez à vérifier que le virtual environment de python est bien activé : 
+
+`source /home/$USER/Documents/hostbase/bin/activate`
+
+La variable $USER est à remplacer par votre nom d'utilisateur, dans mon ca c'est koala.
+
+Cela activera votre venv.Pour ne pas à le faire à chaque fois : 
+
+`sed -i -e $'$a\\\nsource /home/$USER/Documents/hostbase/bin/activate' ~/.bashrc`
+`exec "$SHELL"`
+
+Puis fermez et relancez votre terminal.
 
 
 **Le script ne le lance pas avec un message en rouge.**
