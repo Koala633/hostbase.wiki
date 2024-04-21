@@ -68,7 +68,7 @@ Vous l'aurez compris le script est entièrement autonome une fois que vous avez 
 
 **3 Attack network by name :** ça parle tout seul... vous rentrez le nom d'un réseau est le script fait le reste.
 
-## ** NOTE : si vous scrollez vers le haut de la console vous aurez des infos sur votre config wifi.**
+**## NOTE : si vous scrollez vers le haut de la console vous aurez des infos sur votre config wifi.**
 
 
 **## Une chose très importante à savoir : le fichier "page" situé avec les autres script détermine la technique que vous souhaitez utiliser pour tenter de rentrer sur le réseau wifi.**
