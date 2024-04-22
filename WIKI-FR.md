@@ -86,7 +86,10 @@ La technique wpa3 par QR code demande une configuration supplémentaire dans le 
 
 Vous pouvez aussi utiliser ce script à l'étranger, une page "404" sera utilisée par défaut si jamais le script ne parvient pas à déterminer à quel box il a affaire.
 
-Avant chaque utilisation, n'oubliez pas de brancher vos cartes wifi.
+Vous avez aussi un fichier texte appelé "exe" dans le dossier de hostbase. Ce dernier sert à déterminer si vous voulez utiliser un exe corrompu ou un quelconque payload de votre choix. Passez la valeur sur 1 dans ce fichier et une page microsoft sera présenté a l'user avec votre fichier bien dégeu :) 
+NOTE : ce fichier exécutable doit porter le nom de : miseajour.exe et etre placé dans le meme dossier que microsoft.php
+
+**## Avant chaque utilisation, n'oubliez pas de brancher vos cartes wifi.**
 
 
 **Le code peut surement etre largement améliorer j'en ai pleinement conscience mais ça fait le taf.**
