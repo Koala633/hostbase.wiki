@@ -62,6 +62,10 @@ Le script lance airodump sur une durée de 2 minutes, il sélectionne les 3 rés
 Vous l'aurez compris le script est entièrement autonome une fois que vous avez choisi 1,2 ou 3.
 
 
+![menu](https://zupimages.net/up/24/17/7pey.png)
+
+
+
 **1 Domestic mode :** il n'attaquera pas le réseau sur lequel vous etes connecté, pratique quand on a pas envie de s'auto bourriner
 
 **2 Savage mode :** lui il s'en fou, il attaquera un des 3 réseaux sélectionné y compris le votre si le trafic est supérieur aux autres réseaux
@@ -69,6 +73,9 @@ Vous l'aurez compris le script est entièrement autonome une fois que vous avez 
 **3 Attack network by name :** ça parle tout seul... vous rentrez le nom d'un réseau est le script fait le reste.
 
 **## NOTE : si vous scrollez vers le haut de la console vous aurez des infos sur votre config wifi.**
+
+
+![h2](https://zupimages.net/up/24/17/3cfj.png)
 
 
 **## Une chose très importante à savoir : le fichier "page" situé avec les autres script détermine la technique que vous souhaitez utiliser pour tenter de rentrer sur le réseau wifi.**
@@ -106,7 +113,7 @@ Une fois le tout installé, allez dans le dossier hostbase:
 
 `python3 hostbase.py`   (Debian)
 `python hostbase.py`    (Wifislax et Arch).
-Vous aurez surement des petits bugs au début, j'ai essayé de tester le maximum de truc mais bon le projet est gros pour une personne seule.Je pense que il y aura peut-etre des erreurs à l'installation des dépendances et compagnies car meme si il y a un script d'installation, de mon coté j'ai tout installé depuis un bail donc j'ai peut-etre oublié des trucs.En cas de problème un fichier installPython est là pour vous guider.
+Vous aurez surement des petits bugs au début, j'ai essayé de tester le maximum de truc mais bon le projet est gros pour une personne seule.Je pense que il y aura peut-etre des erreurs à l'installation des dépendances et compagnies car meme si il y a un script d'installation, de mon coté j'ai tout installé depuis un bail donc j'ai peut-etre oublié des trucs. En cas de problème un fichier installPython est là pour vous guider.
 
 
 Anyway je ferai un bilan des bugs chaque semaine pour corriger ça rapidement.
