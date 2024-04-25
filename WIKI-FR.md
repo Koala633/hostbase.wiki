@@ -133,6 +133,8 @@ De toute manière je règlerai les soucis au fur et à mesure.
 
 **# Pensez à brancher vos cartes Wi-Fi AVANT de lancer hostbase**
 
+Testé avec les cartes wifi suivantes : alfa036NHA et alfa036ACH.
+
 
 # **QUESTIONS FRÉQUENTES : **
 
