@@ -8,9 +8,6 @@ Hostbase es un proyecto Francès y Español.
 
 Antes que todo : El codigo de esta nueva version de hostbase fue creado en python en ve de ruby. Este mayor cambio viene de que python tiene mas potencia para automatizar un script como hostbase.
 
-
-**## Antes que todo con hostbase se trata de apoyar en el boton WPS del router.**
-
 Para los que no lo conocen, que diferencia trae hostbase con los otros script ? (Airgeddon, wifiphisher etc...)
 
 
