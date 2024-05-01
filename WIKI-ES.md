@@ -36,7 +36,7 @@ Asi si el usario viene en lapagine del tchat podra contestar algo. Anade mas "re
 
 Con android es muy rapido y quita al usario el paso de entrar la clave wifi.
 
-IMAGE CODE QR à mettre
+![https://zupimages.net/up/24/18/0p3m.png](https://zupimages.net/up/24/18/0p3m.png)
 
 
 **# 4- Por el caso o tienes bastante tarjetas wifi, Hostbase puede cargarse de 3 tarjetas wifi al mismo tiempo .**
@@ -93,9 +93,6 @@ Tambien se puede usar hostbase a fuera del pais, si no encuentra el tipo de rout
 
 
 **## Antes de usar hostbase, que no se olvida de poner las tarjetas wifi.**
-
-
-**Le code peut surement etre largement améliorer j'en ai pleinement conscience mais ça fait le taf.**
 
 
 Hay una version de hostbase para Debian, Arch y Wifiwlax.
