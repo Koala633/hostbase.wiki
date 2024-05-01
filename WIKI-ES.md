@@ -79,8 +79,6 @@ Si detecta que hay mucho mucho trafico en una de las 3 redes inicia directamente
 
 0 = tecnica con codigos QR y el wpa3.
 
-
-La technique wpa3 par QR code demande une configuration supplémentaire dans le fichier php.ini, j'aurais pu l'automatiser mais je considère que c'est propre à chacun car vous avez peut-etre des serveurs qui tournent indépendamment de ça.La configuration demandée pour le fichier php.ini est indiquée dans le dossier `WebPages` fichier :
 La tecnica wpa3 con codigos QR necesita de modificar el ficheri php.ini
 --> Con la version de wifislax se hace la configuracion automaticamente pero con debian o arch la dejo hacer al usario. Esta configuacion del fichero /etc/php.ini esta indcado en el fichero :
 
