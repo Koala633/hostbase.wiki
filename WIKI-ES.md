@@ -9,12 +9,12 @@ Hostbase es un proyecto Francès y Español.
 Antes que todo : El codigo de esta nueva version de hostbase fue creado en python en ve de ruby. Este mayor cambio viene de que python tiene mas potencia para automatizar un script como hostbase.
 
 
-## **1- Para que usar hostbase y no otro script ?**
+**## Antes que todo con hostbase se trata de apoyar en el boton WPS del router.**
 
 Para los que no lo conocen, que diferencia trae hostbase con los otros script ? (Airgeddon, wifiphisher etc...)
 
 
-## **Antes que todo con hostbase se trata de apoyar en el boton WPS del router.**
+**## Antes que todo con hostbase se trata de apoyar en el boton WPS del router.**
 
 
 Pedimos al usario de apoyar el boton WPS del router. Asi quitamos el paso de entrar la larga clave wifi al usario. Parece facil decirlo asi pero en el codigo es un poco mas complicado que eso...
@@ -41,7 +41,7 @@ Con android es muy rapido y quita al usario el paso de entrar la clave wifi.
 ![https://zupimages.net/up/24/18/0p3m.png](https://zupimages.net/up/24/18/0p3m.png)
 
 
-**# 4- Por el caso o tienes bastante tarjetas wifi, Hostbase puede cargarse de 3 tarjetas wifi al mismo tiempo .**
+**# 4- Por el caso o tienes bastante tarjetas wifi, Hostbase puede cargarse de 3 tarjetas wifi al mismo tiempo.**
 
 
 Si no es necesario tener 2 tarjetas wifi para usar el script.
@@ -70,13 +70,13 @@ Si detecta que hay mucho mucho trafico en una de las 3 redes inicia directamente
 2 Modo salvaje : le da igual de tu red...
 3 Test de la red con su nombre
 
-**## NOTA : si vas por arriba se encontra informaciones sobre du configuracion wifi.---> no se olvida de poner las tarjetas wifi ANTES de iniciar hostbase.**
+**# NOTA : si vas por arriba se encontra informaciones sobre du configuracion wifi.---> no se olvida de poner las tarjetas wifi ANTES de iniciar hostbase.**
 
 
 ![h2](https://zupimages.net/up/24/17/3cfj.png)
 
 
-**## OJO : el fichero "pagina" a dentro la carpeta de hostbase esta configurado por defecto con el WPS(1) cambia lo a 0 para el WPA3 modo codigo QR..**
+**## OJO : el fichero "pagina" a dentro la carpeta de hostbase esta configurado por defecto con el WPS(1) cambia lo a 0 para el WPA3 modo codigo QR.**
 
 1 = tecnica que pide de apoyar el boton WPS (por defecto).
 
@@ -114,10 +114,10 @@ Una vez todo instalado, se va en la carpeta de hostbase y se inicia asi :
 Probado con : intel 7260, alfa036NHA y alfa036ACH.
 
 
-# **PREGUNTAS GENERALES : **
+**# PREGUNTAS GENERALES :**
 
 
-**Al iniciar el script me pone : **
+**Al iniciar el script me pone :**
 
 `No module named pandas`
 
@@ -137,7 +137,7 @@ Para no tener que hacerlo cada vez :
 Luego se cierra el terminal y se reinicia.
 
 
-**Siel script se inicia con un mensaje en rojo**
+**Si el script se inicia con un mensaje en rojo**
 
 Eso significa que no tienes tarjetas wifi compatible con hostapd o que no hay 2 tarjetas wifi conectado por un cable al ordenador.
 
@@ -151,13 +151,13 @@ El script pondra `KEY FOUND!` y lineas en verde aparaceran en la pantalla del te
 
 Hostbase esta basado en los falsos puntos de acceso, la conexion al falso punto de acceso no se hace automaticamente o sea si la victima no quiere conectarse o no ve el falso punto de acceso no hay solucion para eso...
 
-## **La victima se ha conectado pero no se ha encontrado la clave wifi, porqué ?**
+**## La victima se ha conectado pero no se ha encontrado la clave wifi, porqué ?**
 
 
 Entoncès el usario no se ha caido en la trampa.
 
 
-**Si anda on no anda el ataque se sale siempre del script con ctrl+c en el terminal de hostbase**
+**Si anda on no anda el ataque se sale siempre del script con `ctrl+c` en el terminal de hostbase**
 
 Hostbase es un proyecto que esta abierto a las donaciones !
 
