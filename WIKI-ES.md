@@ -3,7 +3,7 @@
 
 Este wiki esta hecho por la version 1.7 y superior. Consejo de leer este wiki para arreglar problema que puede aparacer con el script.
 
-Hostbase es un proyecto Francès y Español.
+Hostbase es un proyecto Francès y Español. La version que esta traducido en español es la de Wifislax pero hay versiones para Debian y Arch tambien en inglès.
 
 
 Antes que todo : El codigo de esta nueva version de hostbase fue creado en python en ve de ruby. Este mayor cambio viene de que python tiene mas potencia para automatizar un script como hostbase.
@@ -142,6 +142,10 @@ Eso significa que no tienes tarjetas wifi compatible con hostapd o que no hay 2 
 **Dondé se encontra la clave wifi una vez el ataque terminado ?**
 
 El script pondra `KEY FOUND!` y lineas en verde aparaceran en la pantalla del terminal si la clave ha sido encontrada. El script se conectara automaticamente a la red y un backup de la clave wifi se pondra en la carpeta `/home` 
+
+Ejemplo con la version de Wifislax : 
+
+![https://zupimages.net/up/24/18/ttj0.png](https://zupimages.net/up/24/18/ttj0.png)
 
 
 **El ataque se queda en "Esperamos a la victima... ctrl+c para salir...", porqué ?**
