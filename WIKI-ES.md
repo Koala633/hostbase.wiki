@@ -3,7 +3,7 @@
 
 Este wiki esta hecho por la version 1.7 y superior. Consejo de leer este wiki para arreglar problema que puede aparacer con el script.
 
-Hostbase es un proyecto Francès y Español. La version que esta traducido en español es la de Wifislax pero hay versiones para Debian y Arch tambien en inglès.
+Hostbase es un proyecto Francès y Español. La version que esta traducido en español es la de **Wifislax** pero hay versiones para Debian y Arch tambien en inglès.
 
 
 Antes que todo : El codigo de esta nueva version de hostbase fue creado en python en ve de ruby. Este mayor cambio viene de que python tiene mas potencia para automatizar un script como hostbase.
