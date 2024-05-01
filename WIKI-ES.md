@@ -119,7 +119,6 @@ Probado con : intel 7260, alfa036NHA y alfa036ACH.
 
 `No module named pandas`
 
-Cela signifie que vous n'avez pas lancer hostbase dans le bon dossier ou que vous n'avez pas fait l'installation correctement.Le dossier ou doit etre lancé hostbase est le suivant `/Documents/hostbase/` les autres dossiers sont des sauvegardes du script.Le dossier indiqué est l'endroit ou est installé le virtual environment de python nécéssaire à l'usage du script. Aussi veillez à vérifier que le virtual environment de python est bien activé : 
 Eso significa que hostbase no fue iniciado en la buena carpeta o que hay fallos durante la instalacion.La carpeta dondé hostbase anda es `/Documents/hostbase/` las otras carpetas son backup del script. La carpeta `hostbase` es la que tiene el virtual environment de python necesario para usar el script. Se verifica que el virtual environment de python esta activado con :
 
 `source /home/$USER/Documents/hostbase/bin/activate`
